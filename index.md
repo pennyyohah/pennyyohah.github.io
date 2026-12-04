@@ -16,7 +16,7 @@ I received my M.Sc. in Big Data Technology from the Hong Kong University of Scie
 
 ## News
 
-- **[Dec. 7, 2026]** I will present at [CUE 2026](https://www.xcdsystem.com/ICAE/abstract/index.cfm?ID=HFMVPrU) at Peking University Shenzhen Graduate School. Feel free to come by and talk.
+- **[Dec. 7, 2026]** I will present in the AI4Energy panel at [CUE 2026](https://applied-energy.org/cue2026/index), Peking University Shenzhen Graduate School. Feel free to come by and talk.
 - **[Aug. 2026]** Our paper [OptiMAS](https://arxiv.org/abs/2608.21918) is accepted to EMNLP 2026.
 - **[Apr. 2025]** Our paper on day-ahead electricity price forecasting is published in [Applied Energy](https://doi.org/10.1016/j.apenergy.2024.125201).
 - **[Feb. 2025]** Our paper on identifying the vintage of French wine is published in [Food Chemistry](https://doi.org/10.1016/j.foodchem.2024.141907).
