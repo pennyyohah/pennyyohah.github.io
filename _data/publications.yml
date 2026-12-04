@@ -1,32 +1,45 @@
 main:
 
+  - title: "OptiMAS: Automatically Optimize Multi-Agent System"
+    authors: Yuxin Cheng, Chang Liu, <strong>Hanxin Yu</strong>, Haochen Tan, Taiqiang Wu, Weiqiang Jin, Jie Ran, Kaibo Wang, Xiaoguang Li, Haoli Bai, Graziano Chesi, Ngai Wong
+    conference_short: EMNLP
+    conference: Conference on Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2026.
+    pdf: https://arxiv.org/abs/2608.21918
+    code: https://github.com/Opti-MAS/OptiMAS
+    page: https://aclanthology.org/2026.emnlp-main.470/
+    image: ./assets/img/optimas2026cheng.png
+
+  - title: "Simplicity in dynamic and competitive electricity markets: A case study on enhanced linear models versus complex deep-learning models for day-ahead electricity price forecasting"
+    authors: Xuehui Mao, Shanlin Chen, <strong>Hanxin Yu</strong>, Liwu Duan, Yingjie He, Yinghao Chu
+    conference: Applied Energy, 2025.
+    page: https://doi.org/10.1016/j.apenergy.2024.125201
+    image: ./assets/img/simplicity2025mao.png
+    notes: "Impact Factor: 11.2"
+
+  - title: "Identifying the vintage of French wine using stable isotopes, elemental fingerprints, and a data-driven but explainable approach"
+    authors: <strong>Hanxin Yu</strong>, Yinghao Chu, Xuehai Bian, Shanlin Chen, Baohui Jin, Karyne M. Rogers, Dunming Xu, Xizhe Chen, Hao Wu
+    conference: Food Chemistry, 2025.
+    page: https://doi.org/10.1016/j.foodchem.2024.141907
+    image: ./assets/img/wine2025yu.png
+    notes: "First Author, Impact Factor: 9.8"
+
   - title: "Self-attention mechanism to enhance the generalizability of data-driven time-series prediction: A case study of intra-hour power forecasting of urban distributed photovoltaic systems"
     authors: <strong>Hanxin Yu</strong>, Shanlin Chen, Yinghao Chu, Mengying Li, Yueming Ding, Rongxi Cui, Xin Zhao
-    # conference_short: MICCAI 
     conference: Applied Energy, 2024.
     page: https://www.sciencedirect.com/science/article/pii/S0306261924013904?via%3Dihub
-    # code: https://github.com/MrGiovanni/ContinualLearning
-    # bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/self2024yu.jpg
-    notes: "Impact Factor: 11.2"
+    image: ./assets/img/self2024yu.png
+    notes: "First Author, Impact Factor: 11.2"
 
   - title: Can end-to-end data-driven models outperform traditional semi-physical models in separating 1-min irradiance?
     authors: Yinghao Chu, Dazhi Yang, <strong>Hanxin Yu</strong>, Xin Zhao, Mengying Li
-    # conference_short: MICCAI 
     conference: Applied Energy, 2024.
     page: https://www.sciencedirect.com/science/article/pii/S0306261923017981
-    # code: https://github.com/MrGiovanni/ContinualLearning
-    # bibtex: https://bib.yliu.me/MICCAI23.txt
     image: ./assets/img/can2024chu.jpg
     notes: "Impact Factor: 11.2"
 
-  # - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-  #   authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-  #   conference_short: CVPR
-  #   conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-  #   pdf: https://arxiv.org/pdf/2002.10211.pdf
-  #   code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-  #   page: https://class-il.mpi-inf.mpg.de/mnemonics/
-  #   bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
-  #   notes: Oral Presentation
-  #   image: ./assets/img/teaser_example.png
+  - title: "A multitask encoder–decoder model for quality prediction in injection moulding"
+    authors: Muhammad Muaz, <strong>Hanxin Yu</strong>, Wai Lam Sung, Chang Liu, Benny Drescher
+    conference: Journal of Manufacturing Processes, 2023.
+    page: https://doi.org/10.1016/j.jmapro.2023.08.030
+    image: ./assets/img/moulding2023muaz.png
+    notes: "Impact Factor: 6.8"

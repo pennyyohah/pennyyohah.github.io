@@ -4,19 +4,23 @@ layout: homepage
 
 ## About Me
 
-I am a first-year PhD student in the Department of Systems Engineering at City University of Hong Kong, advised by Prof. [CHU Yinghao](https://scholars.cityu.edu.hk/en/persons/yinghao-chu(a53ea9ef-b5c2-40df-9559-1648b492fe30).html).
+I am a final-year Ph.D. candidate in the Department of Systems Engineering at City University of Hong Kong, advised by Prof. [Yinghao Chu](https://scholars.cityu.edu.hk/en/persons/yinghao-chu(a53ea9ef-b5c2-40df-9559-1648b492fe30).html). My research develops generalizable machine learning methods for scientific and engineering problems.
 
 ## Research Interests
 
-- **Renewable Energy:** solar forecast
-- **Deep Learning:** time series forecast
+- **Scientific machine learning:** generalizable models that combine data with physical and domain knowledge
+- **Forecasting:** time-series, spatiotemporal, and probabilistic prediction
+- **AI for energy and climate**
 
-<!-- ## News
+## News
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019. -->
+- **[Dec. 7, 2026]** I will present at [CUE 2026](https://www.xcdsystem.com/ICAE/abstract/index.cfm?ID=HFMVPrU) at Peking University Shenzhen Graduate School. Feel free to come by and talk.
+- **[2026]** Our paper [OptiMAS](https://arxiv.org/abs/2608.21918) is published at EMNLP 2026.
+- **[Apr. 2025]** Our paper on day-ahead electricity price forecasting is published in [Applied Energy](https://doi.org/10.1016/j.apenergy.2024.125201).
+- **[Feb. 2025]** Our paper on identifying the vintage of French wine is published in [Food Chemistry](https://doi.org/10.1016/j.foodchem.2024.141907).
+- **[2024]** Our paper on self-attention for distributed photovoltaic forecasting is published in [Applied Energy](https://www.sciencedirect.com/science/article/pii/S0306261924013904).
+- **[2024]** Our paper on separating 1-min irradiance is published in [Applied Energy](https://www.sciencedirect.com/science/article/pii/S0306261923017981).
+- **[Oct. 2023]** Our paper on quality prediction in injection moulding is published in the [Journal of Manufacturing Processes](https://doi.org/10.1016/j.jmapro.2023.08.030).
 
 {% include_relative _includes/publications.md %}
 

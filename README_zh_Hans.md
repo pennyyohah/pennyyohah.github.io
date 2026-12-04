@@ -61,30 +61,26 @@ Minimal Light 主题有以下的变量, 你可以在`_config.yml`文件中修改
   
   ```yaml
 # 基本信息
-title: 你的名字
-position: Ph.D. Student
-affiliation: 你的单位
-email: yourname (at) example.edu
+title: YU Hanxin
+position: PhD Candidate
+affiliation: City University of Hong Kong
+email: hanxinyu2-c@my.cityu.edu.hk
 
 # 搜索引擎优化 (SEO)
-keywords: minimal light
-description: 在这里输入网页描述.
+keywords: YU Hanxin, Hanxin YU
+description: YU Hanxin's personal website.
 canonical: https://minimal-light-theme.yliu.me/
 
 # 链接
-google_scholar: https://scholar.google.com/
-cv_link: files/Curriculum_Vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+google_scholar: https://scholar.google.com/citations?user=XEkAo3gAAAAJ&hl=en&oi=ao
+# cv_link: assets/files/curriculum_vitae.pdf
+# github_link: https://github.com/
+linkedin: https://www.linkedin.com/in/penny-yu-442073245/
 
 # 图片路径
-avatar: ./assets/img/avatar.png
+avatar: ./assets/img/avatar.jpg
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
-
-# Google Analytics ID
-google_analytics: UA-111540567-4
   ```
 ### 编辑 `index.md`
 
